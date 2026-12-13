@@ -1,11 +1,33 @@
 # **Contributing**
 
-When contributing to this repository, please first discuss the change you wish to make via issue,
-email, or any other method with the owners of this repository before making a change.
+Before you change anything, read the [contribution policy](#contribution-policy) below. It applies to every
+Privateer repository, and to AI coding agents working on a contributor's behalf.
 
 Please note we have a [code of conduct](CODE_OF_CONDUCT.md); please follow it in all your interactions with the project.
 
 All changes follow the project's [secure development practices](SECURITY.md#secure-development). Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md), never in a public issue.
+
+## Contribution policy
+
+[Maintainers](MAINTAINERS.md) are exempt from rule 1.
+
+Before you open a pull request:
+
+1. Link an issue. Typo fixes, small documentation corrections, and test-only changes don't need one.
+2. Check that nobody else has claimed the issue or opened a pull request for it. If someone has, work with them
+   instead of opening a second one.
+3. Get a maintainer's agreement in a comment on the issue before you add a command, flag, config key, or exported
+   API. A maintainer's own change counts as agreement.
+4. [Sign your commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
+   so GitHub shows them as Verified.
+
+After you open a pull request:
+
+- Answer review comments yourself. You should be able to explain every change without AI help.
+- If a maintainer declines a change, don't reopen it or resubmit the same idea in a new pull request. Follow up on
+  the issue instead.
+- Don't ping maintainers for review or merge, and don't push empty commits to bump a pull request.
+- Keep at most two new-feature pull requests open across Privateer repositories at a time.
 
 ## Pull Request Process
 
