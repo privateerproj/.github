@@ -28,6 +28,7 @@ After you open a pull request:
   the issue instead.
 - Don't ping maintainers for review or merge, and don't push empty commits to bump a pull request.
 - Keep at most two new-feature pull requests open across Privateer repositories at a time.
+- Don't build or promote unofficial tools, sites, or bots that use the Privateer name. Propose them in an issue first.
 
 ## Pull Request Process
 
